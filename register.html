@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IFRI MentorLink - Inscription</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%230d6efd'/%3E%3Cpath d='M50 25 L80 42 L50 60 L20 42 Z' fill='white'/%3E%3C/svg%3E">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0d6efd 0%, #003175 100%);
+            min-height: 100vh;
+        }
+        .card {
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="d-flex align-items-center justify-content-center py-5">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-7 col-lg-5">
+                
+                <div class="card p-4 bg-white">
+                    <div class="text-center mb-4">
+                        <h4 class="fw-bold text-dark"><i class="bi bi-person-plus-fill text-primary"></i> Créer un compte</h4>
+                        <p class="text-muted small">Rejoignez le réseau d'entraide de l'IFRI</p>
+                    </div>
+
+                    <form action="/register" method="POST">
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label class="form-label small fw-bold text-secondary">Nom</label>
+                                <input type="text" name="nom" class="form-control bg-light" placeholder="SOSSOU" required>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label small fw-bold text-secondary">Prénom</label>
+                                <input type="text" name="prenom" class="form-control bg-light" placeholder="Jean" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-secondary">Email Institutionnel</label>
+                            <input type="email" name="email" class="form-control bg-light" placeholder="jean.sossou@ifri.uac.bj" required>
+                        </div>
+
+                        <div class="row g-2 mb-4">
+                            <div class="col-6">
+                                <label class="form-label small fw-bold text-secondary">Ecole</label>
+                                <select name="Ecole" class="form-select bg-light" required></select>
+                                    
+                            </div>
+
+                        <div class="row g-2 mb-4">
+                            <div class="col-6">
+                                <label class="form-label small fw-bold text-secondary">Filière</label>
+                                <select name="filiere" class="form-select bg-light" required>
+                                    <option value="GL">GL</option>
+                                    <option value="IA">IA</option>
+                                    <option value="IM">IM</option>
+                                    <option value="SE&IoT">SE&IoT</option>
+                                    <option value="SI">SI</option>
+                                </select>
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label small fw-bold text-secondary">Niveau d'étude</label>
+                                <select name="niveau" class="form-select bg-light" required>
+                                    <option value="Licence 1">Licence 1</option>
+                                    <option value="Licence 2">Licence 2</option>
+                                    <option value="Licence 3">Licence 3</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                            <label class="form-label small fw-bold text-secondary">Mot de passe</label>
+                            <input type="password" name="password" class="form-control bg-light" placeholder="Choisissez un mot de passe robuste" required>
+                        </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2 fw-bold mb-3">Finaliser l'inscription</button>
+                    </form>
+
+                    <p class="text-center mt-3 small">
+    Déjà inscrit ? <a href="{{ url_for('login') }}" class="text-decoration-none fw-bold">Connectez-vous ici</a>
+</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
